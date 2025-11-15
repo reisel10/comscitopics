@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Science Information</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f5f7fb;
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      border-radius: 15px;
+      overflow: hidden;
+      transition: 0.3s;
+      border: none;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    .preview-btn, .info-btn {
+      border-radius: 30px;
+      padding: 8px 20px;
+    }
+
+    .modal-img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: center;
+      margin: 30px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h2 class="section-title">Computer Science Topics</h2>
+
+  <div class="row g-4">
+
+    <!-- CARD 1 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="images/img6.1.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">What is Computer Science?</h5>
+          <button class="btn btn-outline-primary preview-btn"
+                  data-bs-toggle="modal" data-bs-target="#previewModal"
+                  onclick="setPreview('images/img6.1.jpg')">Preview</button>
+          <button class="btn btn-primary info-btn"
+                  data-bs-toggle="modal" data-bs-target="#infoModal"
+                  onclick="setInfo('What is Computer Science?',
+                  'The study of computers, software, and algorithms to solve problems efficiently. It combines theory, programming, and practical applications.')">Get Info</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="images/img4.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">Why Choose CS?</h5>
+          <button class="btn btn-outline-primary preview-btn"
+                  data-bs-toggle="modal" data-bs-target="#previewModal"
+                  onclick="setPreview('images/img4.jpg')">Preview</button>
+          <button class="btn btn-primary info-btn"
+                  data-bs-toggle="modal" data-bs-target="#infoModal"
+                  onclick="setInfo('Why Choose CS?',
+                  'It’s a fast-growing field with high demand for skilled professionals, opportunities for innovation, creativity, and the ability to work in almost any industry.')">Get Info</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="images/img8.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">Future with CS</h5>
+          <button class="btn btn-outline-primary preview-btn"
+                  data-bs-toggle="modal" data-bs-target="#previewModal"
+                  onclick="setPreview('images/img8.jpg')">Preview</button>
+          <button class="btn btn-primary info-btn"
+                  data-bs-toggle="modal" data-bs-target="#infoModal"
+                  onclick="setInfo('Future with Computer Science',
+                  'CS opens doors to careers in AI, Machine Learning, Cybersecurity, Software Engineering, Robotics, Data Science, Cloud Computing, and Tech Entrepreneurship.')">Get Info</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="images/img9.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">Core Areas of Study</h5>
+          <button class="btn btn-outline-primary preview-btn"
+                  data-bs-toggle="modal" data-bs-target="#previewModal"
+                  onclick="setPreview('images/img9.jpg')">Preview</button>
+          <button class="btn btn-primary info-btn"
+                  data-bs-toggle="modal" data-bs-target="#infoModal"
+                  onclick="setInfo('Core Areas of Computer Science',
+                  'Programming <br> \
+                  Algorithms <br> \
+                  Data Structures <br> \
+                  Databases <br> \
+                  Networking <br> \
+                  Cybersecurity <br> \
+                  Artificial Intelligence <br> \
+                  Software Engineering <br> \
+                  Human-computer Interaction <br> \
+                  Web/Mobile Development.')">Get Info</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="images/img10.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">Skills Developed</h5>
+          <button class="btn btn-outline-primary preview-btn"
+                  data-bs-toggle="modal" data-bs-target="#previewModal"
+                  onclick="setPreview('images/img10.jpg')">Preview</button>
+          <button class="btn btn-primary info-btn"
+                  data-bs-toggle="modal" data-bs-target="#infoModal"
+                  onclick="setInfo('Skills Developed in CS',
+                  'Problem-solving <br> \
+                  Logical Thinking <br> \
+                  Coding <br> \
+                  Debugging <br> \
+                  Teamwork <br> \
+                  Project Management <br> \
+                  Analytical Thinking <br> \
+                  Adaptability to New Technologies.')">Get Info</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="images/img17.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">Global Demand & Opportunities</h5>
+          <button class="btn btn-outline-primary preview-btn"
+                  data-bs-toggle="modal" data-bs-target="#previewModal"
+                  onclick="setPreview('images/img17.jpg')">Preview</button>
+          <button class="btn btn-primary info-btn"
+                  data-bs-toggle="modal" data-bs-target="#infoModal"
+                  onclick="setInfo('Global Demand & Opportunities',
+                  'CS professionals are needed worldwide. Tech hubs, startups, and multinational companies actively seek skilled computer scientists, making it a career with international opportunities.')">Get Info</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 7 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="images/img13.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">CS and Creativity</h5>
+          <button class="btn btn-outline-primary preview-btn"
+                  data-bs-toggle="modal" data-bs-target="#previewModal"
+                  onclick="setPreview('images/img13.jpg')">Preview</button>
+          <button class="btn btn-primary info-btn"
+                  data-bs-toggle="modal" data-bs-target="#infoModal"
+                  onclick="setInfo('Creativity of Computer Science',
+                  'Contrary to popular belief, CS is not just coding. It encourages innovation, design thinking, and creative problem-solving, from developing games to designing apps and interactive experiences.')">Get Info</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 8 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="images/img14.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">Fun Facts</h5>
+          <button class="btn btn-outline-primary preview-btn"
+                  data-bs-toggle="modal" data-bs-target="#previewModal"
+                  onclick="setPreview('images/img14.jpg')">Preview</button>
+          <button class="btn btn-primary info-btn"
+                  data-bs-toggle="modal" data-bs-target="#infoModal"
+                  onclick="setInfo('Fun Computer Science Facts',
+        '🔍 Ada Lovelace is considered the first computer programmer.<br> \
+🔍 The first computer virus was created in 1971 and was called the Creeper.<br> \
+🔍 Video games, social media, and streaming services are products of CS innovation.<br> \
+🔍 The first electronic computer, ENIAC, weighed 27 tons!<br> \
+🔍 Every 1.5 days, humanity creates as much data as existed from the beginning of time until 2003.')">Get Info</button>
+                  
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 9 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="images/img15.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">CS in Everyday Life</h5>
+          <button class="btn btn-outline-primary preview-btn"
+                  data-bs-toggle="modal" data-bs-target="#previewModal"
+                  onclick="setPreview('images/img15.jpg')">Preview</button>
+          <button class="btn btn-primary info-btn"
+                  data-bs-toggle="modal" data-bs-target="#infoModal"
+                  onclick="setInfo('Computer Science in Daily Life',
+                  'Smartphones, online banking, social media, streaming services, GPS, smart homes, self-driving cars, and even healthcare technologies rely on computer science.')">Get Info</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- PREVIEW MODAL -->
+<div class="modal fade" id="previewModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content p-3">
+      <img id="previewImage" class="modal-img" src="">
+    </div>
+  </div>
+</div>
+
+<!-- INFO MODAL -->
+<div class="modal fade" id="infoModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-4">
+      <h4 id="infoTitle"></h4>
+      <p id="infoText" class="mt-3"></p>
+    </div>
+  </div>
+</div>
+
+<script>
+  function setPreview(imageSrc) {
+    document.getElementById('previewImage').src = imageSrc;
+  }
+
+  function setInfo(title, text) {
+    document.getElementById('infoTitle').innerHTML = title;
+    document.getElementById('infoText').innerHTML = text;
+  }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
